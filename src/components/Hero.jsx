@@ -213,7 +213,7 @@ export default function Hero({ isMenuOpen }) {
         >
           <img
             src="/hero-main.png"
-            alt="Centro Estetico Premium"
+            alt="Namas Studio - Massoterapia Specialistica"
             className="absolute inset-0 w-full h-full object-cover object-center"
             loading="eager"
             decoding="async"
